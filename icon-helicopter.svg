@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="hbody" x1="8" y1="44" x2="82" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5DDCFF"/>
+      <stop offset="100%" stop-color="#1A7A92"/>
+    </linearGradient>
+    <linearGradient id="hrotor" x1="4" y1="34" x2="86" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9EEFFF"/>
+      <stop offset="50%" stop-color="#41CAFA"/>
+      <stop offset="100%" stop-color="#9EEFFF"/>
+    </linearGradient>
+    <linearGradient id="htail" x1="70" y1="52" x2="94" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2FA8C8"/>
+      <stop offset="100%" stop-color="#145E72"/>
+    </linearGradient>
+    <linearGradient id="hglass" x1="10" y1="44" x2="32" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B8F0FF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#41CAFA" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── TAIL BOOM (drawn first, behind fuselage) ── -->
+  <path d="M68,54 L93,59 L93,63 L66,63 Z" fill="url(#htail)"/>
+
+  <!-- ── VERTICAL TAIL FIN ── -->
+  <path d="M89,44 L93,44 L93,60 L89,60 Z" rx="1" fill="#1E9AB8"/>
+  <path d="M85,44 L93,44 L91,50 L85,52 Z" fill="#1E9AB8"/>
+
+  <!-- ── TAIL ROTOR (vertical small blades) ── -->
+  <rect x="90" y="47" width="4" height="14" rx="2" fill="url(#hrotor)" opacity="0.9"/>
+  <circle cx="92" cy="54" r="2.8" fill="#1A8FA8"/>
+  <circle cx="92" cy="54" r="1.2" fill="#6DE4FF"/>
+
+  <!-- ── MAIN FUSELAGE ── -->
+  <!-- Main body shape -->
+  <path d="M22,44 C14,44 10,48 10,54 C10,60 14,66 22,66 L66,66 C74,66 80,62 80,57 C80,52 76,48 68,47 L28,44 Z"
+        fill="url(#hbody)"/>
+
+  <!-- ── COCKPIT BUBBLE (glass) ── -->
+  <path d="M10,54 C10,48 14,44 22,44 L32,44 L32,66 L22,66 C14,66 10,60 10,54 Z"
+        fill="url(#hglass)" stroke="#41CAFA" stroke-width="1.2" stroke-opacity="0.5"/>
+  <!-- Cockpit glare -->
+  <path d="M13,49 C15,46 18,44 22,44 L28,44 L26,52 L14,52 Z" fill="white" opacity="0.15"/>
+
+  <!-- ── ROTOR MAST ── -->
+  <rect x="41" y="36" width="5" height="10" rx="2" fill="#1E9AB8"/>
+
+  <!-- ── MAIN ROTOR BLADES ── -->
+  <rect x="5" y="31" width="80" height="7" rx="3.5" fill="url(#hrotor)"/>
+  <!-- Rotor Hub -->
+  <circle cx="45" cy="34" r="6" fill="#1B8FAA"/>
+  <circle cx="45" cy="34" r="3.5" fill="#41CAFA"/>
+  <circle cx="45" cy="34" r="1.5" fill="#0a1f25"/>
+
+  <!-- Blade tip aerodynamic marks -->
+  <ellipse cx="9" cy="34" rx="4" ry="2.5" fill="#9EEFFF" opacity="0.5"/>
+  <ellipse cx="81" cy="34" rx="4" ry="2.5" fill="#9EEFFF" opacity="0.5"/>
+
+  <!-- ── LANDING SKIDS ── -->
+  <!-- Skid struts -->
+  <line x1="28" y1="66" x2="25" y2="78" stroke="#2494AE" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="56" y1="66" x2="56" y2="78" stroke="#2494AE" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Front skid rail -->
+  <line x1="16" y1="78" x2="62" y2="78" stroke="#41CAFA" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Rear skid rail (slightly behind) -->
+  <line x1="20" y1="82" x2="64" y2="82" stroke="#2494AE" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>

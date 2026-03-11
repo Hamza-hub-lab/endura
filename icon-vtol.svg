@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="vwing" x1="0" y1="50" x2="100" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A8FA8" stop-opacity="0.75"/>
+      <stop offset="38%" stop-color="#41CAFA"/>
+      <stop offset="62%" stop-color="#41CAFA"/>
+      <stop offset="100%" stop-color="#1A8FA8" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="vfuse" x1="50" y1="10" x2="50" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7EE8FF"/>
+      <stop offset="100%" stop-color="#1A7A92"/>
+    </linearGradient>
+    <linearGradient id="vmotor" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#41CAFA" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2B7080" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── MAIN WING (straight, wide-span VTOL style) ── -->
+  <!-- Left wing panel -->
+  <path d="M50,44 L6,50 L6,58 L50,56 Z" fill="url(#vwing)" opacity="0.88"/>
+  <!-- Right wing panel -->
+  <path d="M50,44 L94,50 L94,58 L50,56 Z" fill="url(#vwing)" opacity="0.88"/>
+
+  <!-- Wing tip fairings -->
+  <ellipse cx="6" cy="54" rx="3" ry="5.5" fill="#2AAAC8"/>
+  <ellipse cx="94" cy="54" rx="3" ry="5.5" fill="#2AAAC8"/>
+
+  <!-- ── FORWARD CANARD / SMALL FRONT WING ── -->
+  <path d="M50,28 L26,32 L27,37 L50,35 L73,37 L74,32 Z" fill="#2AAAC8" opacity="0.7"/>
+
+  <!-- ── HORIZONTAL TAIL STABILIZER ── -->
+  <path d="M50,79 L34,84 L35,88 L50,86 L65,88 L66,84 Z" fill="#145E72" opacity="0.9"/>
+
+  <!-- ── VERTICAL FIN ── -->
+  <path d="M47,70 L53,70 L52,86 L48,86 Z" fill="#1E9AB8"/>
+
+  <!-- ── FUSELAGE ── -->
+  <path d="M46,12 C46,10 54,10 54,12 L56,70 C56,72 54,74 50,74 C46,74 44,72 44,70 Z"
+        fill="url(#vfuse)"/>
+  <!-- Center spine line -->
+  <line x1="50" y1="16" x2="50" y2="72" stroke="#0a1f25" stroke-width="1" stroke-opacity="0.3"/>
+
+  <!-- ── NOSE ── -->
+  <ellipse cx="50" cy="12" rx="4.5" ry="6" fill="#7EE8FF"/>
+  <circle cx="50" cy="8" r="1.8" fill="#41CAFA"/>
+
+  <!-- ══════════════════════════════════════ -->
+  <!-- ── VTOL ROTORS (4 rotors on wings) ── -->
+  <!-- ══════════════════════════════════════ -->
+
+  <!-- FRONT-LEFT rotor -->
+  <circle cx="22" cy="34" r="10" fill="url(#vmotor)" stroke="#41CAFA" stroke-width="1.8"/>
+  <line x1="15" y1="34" x2="29" y2="34" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="22" y1="27" x2="22" y2="41" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="22" cy="34" r="3.2" fill="#1A8FA8"/>
+  <circle cx="22" cy="34" r="1.5" fill="#6DDFFF"/>
+
+  <!-- FRONT-RIGHT rotor -->
+  <circle cx="78" cy="34" r="10" fill="url(#vmotor)" stroke="#41CAFA" stroke-width="1.8"/>
+  <line x1="71" y1="34" x2="85" y2="34" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="78" y1="27" x2="78" y2="41" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="78" cy="34" r="3.2" fill="#1A8FA8"/>
+  <circle cx="78" cy="34" r="1.5" fill="#6DDFFF"/>
+
+  <!-- REAR-LEFT rotor -->
+  <circle cx="20" cy="54" r="10" fill="url(#vmotor)" stroke="#41CAFA" stroke-width="1.8"/>
+  <line x1="13" y1="54" x2="27" y2="54" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="20" y1="47" x2="20" y2="61" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="20" cy="54" r="3.2" fill="#1A8FA8"/>
+  <circle cx="20" cy="54" r="1.5" fill="#6DDFFF"/>
+
+  <!-- REAR-RIGHT rotor -->
+  <circle cx="80" cy="54" r="10" fill="url(#vmotor)" stroke="#41CAFA" stroke-width="1.8"/>
+  <line x1="73" y1="54" x2="87" y2="54" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <line x1="80" y1="47" x2="80" y2="61" stroke="#41CAFA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="80" cy="54" r="3.2" fill="#1A8FA8"/>
+  <circle cx="80" cy="54" r="1.5" fill="#6DDFFF"/>
+
+  <!-- ── REAR PUSHER PROP ── -->
+  <circle cx="50" cy="76" r="3.8" fill="#1A8FA8"/>
+  <circle cx="50" cy="76" r="2" fill="#41CAFA"/>
+  <rect x="41" y="74.5" width="18" height="3" rx="1.5" fill="#9EEFFF" opacity="0.8"/>
+
+  <!-- ── SENSOR/CAMERA POD ── -->
+  <ellipse cx="50" cy="50" rx="3.8" ry="4.5" fill="#0e2830"/>
+  <circle cx="50" cy="50" r="2" fill="#1A8FA8"/>
+  <circle cx="50" cy="50" r="0.9" fill="#41CAFA" opacity="0.7"/>
+</svg>
